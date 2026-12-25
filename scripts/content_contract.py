@@ -1,5 +1,4 @@
 """Offline content and URL contracts. Ownership and factual review stay human."""
-from pathlib import Path
 import json
 import re
 from urllib.parse import urlsplit
